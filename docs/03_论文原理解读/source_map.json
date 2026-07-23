@@ -1,0 +1,39 @@
+{
+  "paper": {
+    "title": "基于分层式MPC的分布式四轮驱动车辆轨迹跟踪控制方法",
+    "authors": ["肖跃", "贺宜", "张鸣"],
+    "journal": "机械工程学报",
+    "year": 2026,
+    "volume": 62,
+    "issue": 8,
+    "pages": "475-488",
+    "doi": "10.3901/JME.260142",
+    "source_file_in_repository": true,
+    "source_file": "../../基于分层式MPC的分布式四轮驱动车辆轨迹跟踪控制方法_肖跃.pdf"
+  },
+  "blocks": [
+    {"id": "S001", "page": 1, "type": "abstract_claim", "topic": "tracking-stability conflict", "reader_section": "1"},
+    {"id": "S002", "page": "2-3", "type": "background", "topic": "phase-plane boundary dependence", "reader_section": "2"},
+    {"id": "S003", "page": 3, "type": "model", "equations": "1-6", "topic": "two-DOF lateral dynamics", "reader_section": "4"},
+    {"id": "S004", "page": "3-4", "type": "model", "equations": "7-12", "topic": "Frenet tracking state space", "reader_section": "5"},
+    {"id": "S005", "page": "4-5", "type": "model", "equations": "13-24", "topic": "modified Dugoff and vertical load", "reader_section": "6"},
+    {"id": "S006", "page": 5, "type": "controller", "equations": "25-39", "topic": "incremental MPC and QP", "reader_section": "7"},
+    {"id": "S007", "page": "6-9", "type": "controller", "equations": "41-67", "topic": "stability, speed compensation and allocation", "reader_section": "8-9"},
+    {"id": "S008", "page": "10-11", "type": "results", "figures": "18-24", "topic": "double-lane-change comparison", "reader_section": "10.2"},
+    {"id": "S009", "page": "11-12", "type": "results", "figures": "25-32", "topic": "overtaking and allocation error", "reader_section": "10.3"},
+    {"id": "S010", "page": 12, "type": "conclusion", "topic": "accuracy-stability coordination", "reader_section": "12"},
+    {"id": "F001", "page": 6, "type": "figure", "source_label": "Fig. 3", "asset": "assets/fig03_control_architecture.png"},
+    {"id": "F002", "page": 7, "type": "figure", "source_label": "Fig. 7", "asset": "assets/fig07_longitudinal_control.png"},
+    {"id": "F003", "page": 7, "type": "figure", "source_label": "Fig. 8", "asset": "assets/fig08_ackermann_geometry.png"},
+    {"id": "T001", "page": 6, "type": "table", "source_label": "Table 1", "asset": "assets/table01_steer_difference.png"},
+    {"id": "T002", "page": 9, "type": "table", "source_label": "Table 2", "asset": "assets/table02_vehicle_parameters.png"},
+    {"id": "T003", "page": 9, "type": "table", "source_label": "Table 3", "asset": "assets/table03_controller_parameters.png"}
+  ],
+  "additional_assets": [
+    {"page": 9, "source_label": "Fig. 9", "asset": "assets/fig09_original_dlc_path.png"},
+    {"page": 10, "source_label": "Fig. 18", "asset": "assets/fig18_original_lateral_error.png"},
+    {"page": 11, "source_label": "Fig. 25", "asset": "assets/fig25_original_overtake_path.png"},
+    {"page": 12, "source_label": "Fig. 28", "asset": "assets/fig28_original_overtake_error.png"},
+    {"page": 12, "source_label": "Fig. 30", "asset": "assets/fig30_original_speed.png"}
+  ]
+}

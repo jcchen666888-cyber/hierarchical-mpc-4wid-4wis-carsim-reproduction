@@ -1,0 +1,40 @@
+PARSFILE
+#FullDataName I/O Channels: Export`Paper 4WID-4WIS States`PaperRepro
+EXPORT Xo
+EXPORT Yo
+EXPORT Yaw
+EXPORT Vx
+EXPORT Vy
+EXPORT Beta
+EXPORT AVz
+EXPORT Steer_L1
+EXPORT Steer_R1
+EXPORT Steer_L2
+EXPORT Steer_R2
+EXPORT Fy_L1
+EXPORT Fy_R1
+EXPORT Fy_L2
+EXPORT Fy_R2
+EXPORT Fz_L1
+EXPORT Fz_R1
+EXPORT Fz_L2
+EXPORT Fz_R2
+EXPORT M_Mtr_D1_L
+EXPORT M_Mtr_D1_R
+EXPORT M_Mtr_D2_L
+EXPORT M_Mtr_D2_R
+EXPORT Alpha_L1
+EXPORT Alpha_R1
+EXPORT Alpha_L2
+EXPORT Alpha_R2
+EXPORT Ay
+EXPORT Ax
+LOG_ENTRY Used Dataset: I/O Channels: Export; { PaperRepro } Paper 4WID-4WIS States
+#Library : I/O Channels: Export
+#DataSet : Paper 4WID-4WIS States
+#Category: PaperRepro
+#FileID  : Export_9a6f0010-aaaa-4aaa-8aaa-aaaaaaaaaaaa
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Export Channels
+END

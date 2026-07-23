@@ -1,0 +1,31 @@
+PARSFILE
+#FullDataName Procedures`Paper Overtake 20 mps Mu 0.35`PaperRepro
+OPT_INIT_PATH 1
+OPT_STOP 1
+SSTART 0
+TSTART 0
+TSTART_WRITE 0
+TSTOP 13
+SSTOP 280
+OPT_DIRECTION 0
+*SPEED 72
+INSTALL_SPEED_CONTROLLER
+OPT_SC 3
+SET_ISPEED_FOR_ID 0
+SPEED_ID_SC = SPEED_TARGET_ID
+SPEED_TARGET_COMBINE ADD
+SPEED_TARGET_S_CONSTANT 0
+SPEED_TARGET_CONSTANT 72
+OPT_SC_ENGINE_BRAKING 0
+PARSFILE Control\Braking\PbkCon_bf4961f4-c4cf-4b18-a8f7-5f65e31ecd3f.par
+PARSFILE Control\Gear_at\GearCL_3f60e7d2-b8c4-4d68-a9c4-d897bb3e2a86.par
+PARSFILE Roads\3D_Road\Road_9a6f0006-6666-4666-8666-666666666666.par
+LOG_ENTRY Used Dataset: Procedures; { PaperRepro } Paper Overtake 20 mps Mu 0.35
+#Library : Procedures
+#DataSet : Paper Overtake 20 mps Mu 0.35
+#Category: PaperRepro
+#FileID  : Proc_9a6f0008-8888-4888-8888-888888888888
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Procedure
+END

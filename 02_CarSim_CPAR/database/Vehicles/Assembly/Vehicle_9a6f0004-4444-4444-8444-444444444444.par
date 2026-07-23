@@ -1,0 +1,55 @@
+PARSFILE
+#FullDataName Vehicle: Assembly`Paper 4WID-4WIS EV AWD/4Mot`PaperRepro
+#VehCode Ind_Ind
+IUNIT_INCREMENT
+IVEHICLE = IVEHICLE + 1
+NAXLES 2
+IOBJECT_SAVE
+symbol_add  <<vehicle>> 1
+symbol_add  <<unit>> 1
+INSTALL_SPEED_CONTROLLER
+PARSFILE Steering\System2\StrSys2_25d9c47e-6437-40ab-9054-2134f14f0d2d.par
+iaxle 1
+symbol_add  <<axle>> 1
+PARSFILE Suspensions\Kin_Indy\KinInd_9a6f0002-2222-4222-8222-222222222222.par
+PARSFILE Suspensions\Compliance\CmpInd_75f33e4d-a05c-47e1-a809-10c0d59b38de.par
+OPT_ALL_FOUR_TIRES_ALIKE 1
+itire 1
+iside 1
+WRITE_ADD_REFERENCE_FRAME_WHEEL
+symbol_push  <<tire>> L<<axle>>
+PARSFILE Tires\Tire\Tire_a4933b6c-5f40-41ae-b564-99a89f2f99c7.par
+iside 2
+WRITE_ADD_REFERENCE_FRAME_WHEEL
+symbol_push  <<tire>> R<<axle>>
+PARSFILE Tires\Tire\Tire_a4933b6c-5f40-41ae-b564-99a89f2f99c7.par
+iaxle 2
+symbol_add  <<axle>> 1
+PARSFILE Suspensions\Kin_Indy\KinInd_9a6f0003-3333-4333-8333-333333333333.par
+PARSFILE Suspensions\Compliance\CmpInd_de979640-7f0d-460e-8a33-c60537f41e3d.par
+iside 1
+WRITE_ADD_REFERENCE_FRAME_WHEEL
+symbol_push  <<tire>> L<<axle>>
+PARSFILE Tires\Tire\Tire_a4933b6c-5f40-41ae-b564-99a89f2f99c7.par
+iside 2
+WRITE_ADD_REFERENCE_FRAME_WHEEL
+symbol_push  <<tire>> R<<axle>>
+PARSFILE Tires\Tire\Tire_a4933b6c-5f40-41ae-b564-99a89f2f99c7.par
+symbol_add  <<axle>> -1
+WRITE_ADD_REFERENCE_FRAME_BODY
+PARSFILE Vehicles\Sprung_Mass\SprMass_9a6f0001-1111-4111-8111-111111111111.par
+PARSFILE Aerodynamics\Aero_Main\Aero_db988a1d-4f04-40ca-b2eb-75902adea4ca.par
+PARSFILE Powertrain\4wd\4WD_e6cbf4dd-fb94-4478-aba0-d292b92a917e.par
+PARSFILE Brakes\4W_System\Brk4W_2276dc13-2698-4949-b4a6-c2745f75552b.par
+symbol_add  <<axle>> 1
+PARSFILE Animator\Vehicles\AniVeh_744dc54f-cca9-4d31-8bee-3535b6477b13.par
+IOBJECT_RESTORE
+LOG_ENTRY Used Dataset: Vehicle: Assembly; { PaperRepro } Paper 4WID-4WIS EV AWD/4Mot
+#Library : Vehicle: Assembly
+#DataSet : Paper 4WID-4WIS EV AWD/4Mot
+#Category: PaperRepro
+#FileID  : Vehicle_9a6f0004-4444-4444-8444-444444444444
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Ind_Ind
+END

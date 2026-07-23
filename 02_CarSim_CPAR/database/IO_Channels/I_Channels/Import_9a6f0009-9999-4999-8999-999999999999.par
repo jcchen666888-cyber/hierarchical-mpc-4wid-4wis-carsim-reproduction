@@ -1,0 +1,19 @@
+PARSFILE
+#FullDataName I/O Channels: Import`Paper 4WID-4WIS Commands`PaperRepro
+IMP_STEER_L1 Replace 0.0! 1
+IMP_STEER_R1 Replace 0.0! 1
+IMP_STEER_L2 Replace 0.0! 1
+IMP_STEER_R2 Replace 0.0! 1
+IMP_M_MOTOR_CMD_D1_L Replace 0.0! 1
+IMP_M_MOTOR_CMD_D1_R Replace 0.0! 1
+IMP_M_MOTOR_CMD_D2_L Replace 0.0! 1
+IMP_M_MOTOR_CMD_D2_R Replace 0.0! 1
+LOG_ENTRY Used Dataset: I/O Channels: Import; { PaperRepro } Paper 4WID-4WIS Commands
+#Library : I/O Channels: Import
+#DataSet : Paper 4WID-4WIS Commands
+#Category: PaperRepro
+#FileID  : Import_9a6f0009-9999-4999-8999-999999999999
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Import Channels
+END
