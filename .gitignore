@@ -1,0 +1,20 @@
+# CarSim standard/proprietary databases and generated expanded databases
+02_CarSim_CPAR/PaperDB/
+02_CarSim_CPAR/PaperRunDB*/
+
+# Temporary PDF renders and runtime logs
+tmp/
+04_联仿数据/运行日志/
+**/simfile.sim
+
+# MATLAB/Simulink generated files
+slprj/
+*.asv
+*.autosave
+*.slxc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
