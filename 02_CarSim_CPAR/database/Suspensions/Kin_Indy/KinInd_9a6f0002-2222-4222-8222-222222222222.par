@@ -1,0 +1,41 @@
+PARSFILE
+#FullDataName Suspension: Independent System Kinematics`Paper 4WID-4WIS Front`PaperRepro
+iside 1
+OPT_JNC_DESIGN 1
+OPT_IND_KIN 0
+R_US_STR 0.711204
+L_TRACK 1675
+Y_CL_SUSP 0
+M_US 120
+M_US_IND 34.61
+M_US_STR 25.39
+IW 0.12
+IW_XXZZ 0.06
+JNC_DESIGN 0
+A_TOE 0
+A_CAMBER 0
+PARSFILE Suspensions\Dive\Dive_36ccca6d-bb82-4b12-b31e-e1aaa482edaa.par
+PARSFILE Suspensions\Longitudinal\SusX_35125851-77f6-44c6-bcb0-732d9aa828f0.par
+PARSFILE Suspensions\Camber\Camber_31c8e63a-6ec9-4a2b-9249-56e8917ff02b.par
+PARSFILE Suspensions\Lateral\LatJnc_c53ecfc6-5914-4478-97c7-9423e28aec52.par
+iside 2
+M_US_IND 34.61
+M_US_STR 25.39
+IW 0.12
+IW_XXZZ 0.06
+JNC_DESIGN 0
+A_TOE 0
+A_CAMBER 0
+PARSFILE Suspensions\Dive\Dive_36ccca6d-bb82-4b12-b31e-e1aaa482edaa.par
+PARSFILE Suspensions\Longitudinal\SusX_35125851-77f6-44c6-bcb0-732d9aa828f0.par
+PARSFILE Suspensions\Camber\Camber_31c8e63a-6ec9-4a2b-9249-56e8917ff02b.par
+PARSFILE Suspensions\Lateral\LatJnc_c53ecfc6-5914-4478-97c7-9423e28aec52.par
+LOG_ENTRY Used Dataset: Suspension: Independent System Kinematics; { PaperRepro } Paper 4WID-4WIS Front
+#Library : Suspension: Independent System Kinematics
+#DataSet : Paper 4WID-4WIS Front
+#Category: PaperRepro
+#FileID  : KinInd_9a6f0002-2222-4222-8222-222222222222
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Independent
+END

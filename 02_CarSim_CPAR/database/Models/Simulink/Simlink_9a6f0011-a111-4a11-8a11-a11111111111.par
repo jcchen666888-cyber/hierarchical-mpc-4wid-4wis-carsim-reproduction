@@ -1,0 +1,35 @@
+PARSFILE
+#FullDataName Models: Simulink`Paper DLC Strategy A`PaperRepro
+#RunMdlFile Extensions\Simulink\Paper4WID4WIS_DLC_A.slx
+SIMULINK_MODEL_FILE Extensions\Simulink\Paper4WID4WIS_DLC_A.slx
+#RingCtrl0 -1
+#RingCtrl2 0
+*MULTI_SOLVERS 0
+*MULTI_S_WRAPPER 0
+#CheckBox0 0
+*USE_ALT_DIR 0
+#CheckBox1 0
+*USE_DIFF_SOLVERS 0
+#CheckBox3 1
+#CheckBox5 0
+#RingCtrl1 0
+OPT_INT_METHOD 0
+#CheckBox4 1
+OPT_IO_SYNC_FM 1
+*TSTEP 0.001
+*FREQ_MODEL 1000
+*TSTEP_OUT 0.01
+*FREQ_OUT 100
+tstep 0.001
+iprint 10
+PARSFILE IO_Channels\I_Channels\Import_9a6f0009-9999-4999-8999-999999999999.par
+PARSFILE IO_Channels\O_Channels\Export_9a6f0010-aaaa-4aaa-8aaa-aaaaaaaaaaaa.par
+LIVE_SERVER_UPDATE_FREQ_MAX 60
+LOG_ENTRY Used Dataset: Models: Simulink; { PaperRepro } Paper DLC Strategy A
+#Library : Models: Simulink
+#DataSet : Paper DLC Strategy A
+#Category: PaperRepro
+#FileID  : Simlink_9a6f0011-a111-4a11-8a11-a11111111111
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+END

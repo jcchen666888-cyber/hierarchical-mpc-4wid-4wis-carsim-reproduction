@@ -1,0 +1,32 @@
+PARSFILE
+#FullDataName CarSim Run Control`Paper DLC C Composite`PaperRepro
+#VEHICLECODE Ind_Ind
+symbol_push  <<vehicle>> 0
+symbol_push  <<unit>> 0
+symbol_push  <<axle>> 0
+symbol_push  <<s>> 0
+symbol_push  <<o>> 0
+symbol_push  <<id_run>> Run_9a6f0023-c333-4c33-8c33-c33333333333
+OPT_ALL_WRITE 0
+IOBJECT 0
+IUNIT 0
+IVEHICLE 0
+OPT_INT_METHOD 0
+OPT_VS_FILETYPE 2
+PARSFILE Models\Simulink\Simlink_9a6f0013-a333-4a33-8a33-a33333333333.par
+PARSFILE Vehicles\Assembly\Vehicle_9a6f0004-4444-4444-8444-444444444444.par
+PARSFILE Procedures\Proc_9a6f0007-7777-4777-8777-777777777777.par
+PARSFILE Generic\VS_commands\GenVS_9a6f0015-bbbb-4bbb-8bbb-bbbbbbbbbbbb.par
+*TSTOP 8
+Title Paper DLC C Composite <PaperRepro>
+CATEGORY PaperRepro
+DATASET_TITLE Paper DLC C Composite
+LOG_ENTRY Used Dataset: CarSim Run Control; { PaperRepro } Paper DLC C Composite
+#Library : CarSim Run Control
+#DataSet : Paper DLC C Composite
+#Category: PaperRepro
+#FileID  : Run_9a6f0023-c333-4c33-8c33-c33333333333
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Run
+END

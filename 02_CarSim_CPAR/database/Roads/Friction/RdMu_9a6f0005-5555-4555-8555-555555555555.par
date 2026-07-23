@@ -1,0 +1,17 @@
+PARSFILE
+#FullDataName Road: Friction Map, S-L Grid`Paper Mu = 0.35`PaperRepro
+MU_ROAD_CARPET 2D_STEP
+0, -15, 15
+-200, 0.35, 0.35
+500, 0.35, 0.35
+ENDTABLE
+*SCALAR 0.35
+LOG_ENTRY Used Dataset: Road: Friction Map, S-L Grid; { PaperRepro } Paper Mu = 0.35
+#Library : Road: Friction Map, S-L Grid
+#DataSet : Paper Mu = 0.35
+#Category: PaperRepro
+#FileID  : RdMu_9a6f0005-5555-4555-8555-555555555555
+#Product : CarSim 2023.2
+#DataVer : 2023.2
+#VehCode Mu via S-L Grid
+END
